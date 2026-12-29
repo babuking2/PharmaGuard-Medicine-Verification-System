@@ -71,7 +71,7 @@ PharmaGuard/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone [https://github.com/babuking2/PharmaGuard-Medicine-Verification-System.git](https://github.com/babuking2/PharmaGuard-Medicine-Verification-System.git)
 cd PharmaGuard
 ```
 
